@@ -1,0 +1,266 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Survey | Nabin Khadka</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f8fb;
+      color: #1f2a37;
+      line-height: 1.7;
+    }
+
+    nav {
+      background: #ffffff;
+      padding: 18px;
+      border-bottom: 1px solid #dfe7ee;
+    }
+
+    nav a {
+      color: #123c69;
+      text-decoration: none;
+      font-weight: bold;
+      margin-right: 20px;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    h1, h2, h3 {
+      color: #123c69;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 25px 0;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(18, 60, 105, 0.08);
+    }
+
+    .highlight {
+      background: #e4f5ef;
+      border-left: 5px solid #2f8f73;
+      padding: 18px;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #dfe7ee;
+      text-align: left;
+    }
+
+    th {
+      background: #dfeefb;
+      color: #123c69;
+    }
+
+    .note {
+      color: #5f6c7b;
+      font-size: 0.95rem;
+    }
+
+    .back {
+      display: inline-block;
+      background: #123c69;
+      color: white;
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 650px) {
+      table {
+        font-size: 0.85rem;
+      }
+
+      th, td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="cross-sectional.html">Cross-Sectional Study</a>
+  <a href="regression.html">Regression Analysis</a>
+  <a href="ttest.html">T-Test Experiment</a>
+  <a href="survey.html">Student Survey</a>
+</nav>
+
+<main class="container">
+
+  <h1>Student Mental Health Survey</h1>
+  <p><strong>PH 320: Applied Biostatistics in Public Health</strong></p>
+
+  <div class="card">
+    <h2>Survey Overview</h2>
+
+    <p>
+      For our PH 320 class activity, we collected survey responses
+      from 29 York College students during one afternoon on campus.
+      We asked questions about financial impact, mental health,
+      working while attending college, exercise, sleep, and coursework.
+    </p>
+
+    <p>
+      This was a small pilot survey for a class assignment, not
+      approved research. We used a convenience sample because
+      participants were approached on campus.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Research Question</h2>
+
+    <p>
+      Are working students more affected by their financial situation
+      than students who do not work?
+    </p>
+
+    <p>
+      We used an independent-samples t-test to compare the average
+      financial impact ratings between the two groups.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Results</h2>
+
+    <table>
+      <tr>
+        <th>Group</th>
+        <th>Mean Financial Impact</th>
+      </tr>
+      <tr>
+        <td>Working students (Yes)</td>
+        <td>6.60</td>
+      </tr>
+      <tr>
+        <td>Non-working students (No)</td>
+        <td>5.29</td>
+      </tr>
+    </table>
+
+    <div class="highlight">
+      <p><strong>Mean difference:</strong> 1.31 points</p>
+      <p><strong>p-value:</strong> 0.312</p>
+      <p><strong>Sample sizes:</strong> 15 working students and 14 non-working students</p>
+    </div>
+
+    <h3>Three-Sentence Statistical Interpretation</h3>
+
+    <p>
+      1. Working students had a higher average financial impact
+      rating (6.60) than non-working students (5.29).
+    </p>
+
+    <p>
+      2. The difference between the two groups was 1.31 points.
+    </p>
+
+    <p>
+      3. The p-value was 0.312, which is greater than 0.05, so
+      the difference was not statistically significant.
+    </p>
+
+    <h3>What Does This Mean in Simple Words?</h3>
+
+    <p>
+      In our small survey, working students reported a higher
+      financial impact score. However, the statistical test did
+      not provide enough evidence to conclude that the two groups
+      were different in the larger student population.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Data Cleaning</h2>
+
+    <p>
+      Before analyzing the survey, we reviewed the answers and
+      identified problems in the three typing-box questions:
+      coursework hours, sleep hours, and age.
+    </p>
+
+    <p>We followed these cleaning rules:</p>
+
+    <ul>
+      <li>Removed words attached to numbers. For example, "5 hours" became 5.</li>
+      <li>Used the midpoint for ranges. For example, "5-7" became 6.</li>
+      <li>Used the midpoint for vague ranges. For example, "Around 20-23ish" became 21.5.</li>
+      <li>Left "30 +" for age blank because there was no exact number.</li>
+      <li>Kept the original answers and placed cleaned values in separate columns.</li>
+    </ul>
+
+    <div class="highlight">
+      <strong>Methods statement:</strong>
+      Thirteen coursework answers and twelve sleep answers were ranges
+      or had words attached; ranges were replaced with their midpoint,
+      and one age was left blank.
+    </div>
+
+    <p class="note">
+      The financial impact and mental health rating questions, along
+      with the work and exercise questions, had usable responses
+      from all 29 participants.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Limitations</h2>
+
+    <p>
+      This survey included only 29 students who were approached
+      on campus during one afternoon. It was a convenience sample,
+      so the results cannot represent all York College students.
+      Also, the survey shows differences between groups but cannot
+      explain why students reported different financial impact
+      ratings or prove that working caused those differences.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>What I Learned</h2>
+
+    <p>
+      This assignment taught me that real data does not always
+      arrive ready for analysis. We need to check answers, clean
+      the data carefully, and explain every change before running
+      a statistical test. I also learned that a difference in
+      averages does not always mean the result is statistically
+      significant.
+    </p>
+  </div>
+
+  <a class="back" href="index.html">Back to Portfolio Home</a>
+
+</main>
+
+</body>
+</html>
+```
