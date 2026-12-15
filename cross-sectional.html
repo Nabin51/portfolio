@@ -1,146 +1,182 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What Cross-Sectional Data Can and Cannot Tell Us</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+\<!DOCTYPE html>
 
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f4f8fb;
-      color: #1f2a37;
-      line-height: 1.8;
-    }
+\<html lang="en"> \<head>   \<meta charset="UTF-8">   \<meta name="viewport" content="width=device-width, initial-scale=1.0">   \<title>What Cross-Sectional Data Can and Cannot Tell Us\</title>   \<style>     \* {       box-sizing: border-box;     }
 
-    nav {
-      background: #ffffff;
-      border-bottom: 1px solid #dfe7ee;
-      padding: 16px 0;
-      box-shadow: 0 2px 8px rgba(18, 60, 105, 0.06);
-    }
+```
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f8fb;
+  color: #1f2a37;
+  line-height: 1.8;
+}
 
-    nav .container {
-      max-width: 1100px;
-      width: calc(100% - 32px);
-      margin: 0 auto;
-      display: flex;
-      gap: 32px;
-      align-items: center;
-    }
+nav {
+  background: #ffffff;
+  border-bottom: 1px solid #dfe7ee;
+  padding: 16px 0;
+  box-shadow: 0 2px 8px rgba(18, 60, 105, 0.06);
+}
 
-    nav a {
-      color: #123c69;
-      text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 700;
-    }
+nav .container {
+  max-width: 1100px;
+  width: calc(100% - 32px);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
 
-    nav a:hover {
-      text-decoration: underline;
-    }
+nav a {
+  color: #123c69;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
 
-    main {
-      max-width: 700px;
-      width: 100%;
-      margin: 60px auto;
-      padding: 40px 20px;
-      background: #ffffff;
-      border-radius: 12px;
-      box-shadow: 0 10px 24px rgba(18, 60, 105, 0.06);
-    }
+nav a:hover {
+  text-decoration: underline;
+}
 
-    h1 {
-      font-size: 2.2rem;
-      color: #123c69;
-      line-height: 1.2;
-      margin-top: 0;
-      margin-bottom: 32px;
-    }
+main {
+  max-width: 700px;
+  width: calc(100% - 32px);
+  margin: 60px auto;
+  padding: 40px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(18, 60, 105, 0.06);
+}
 
-    h2 {
-      font-size: 1.3rem;
-      color: #2b6cb0;
-      margin-top: 28px;
-      margin-bottom: 16px;
-      font-weight: 700;
-    }
+h1 {
+  font-size: 2.2rem;
+  color: #123c69;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 32px;
+}
 
-    p {
-      margin: 0 0 20px 0;
-      font-size: 1.05rem;
-    }
+h2 {
+  font-size: 1.3rem;
+  color: #2b6cb0;
+  margin-top: 28px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
 
-    footer {
-      margin-top: 48px;
-      padding-top: 24px;
-      border-top: 1px solid #dfe7ee;
-      font-size: 0.9rem;
-      color: #5f6c7b;
-      text-align: center;
-    }
+p {
+  margin: 0 0 20px 0;
+  font-size: 1.05rem;
+}
 
-    footer a {
-      color: #2b6cb0;
-      text-decoration: none;
-    }
+footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid #dfe7ee;
+  font-size: 0.9rem;
+  color: #5f6c7b;
+  text-align: center;
+}
 
-    footer a:hover {
-      text-decoration: underline;
-    }
+footer a {
+  color: #2b6cb0;
+  text-decoration: none;
+}
 
-    @media (max-width: 600px) {
-      nav .container {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-      }
+footer a:hover {
+  text-decoration: underline;
+}
 
-      main {
-        margin: 20px auto;
-        padding: 24px 16px;
-      }
+@media (max-width: 600px) {
+  nav .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
 
-      h1 {
-        font-size: 1.8rem;
-      }
-    }
-  </style>
-</head>
-<body>
-  <nav>
-    <div class="container">
-      <a href="index.html">Home</a>
-      <a href="cross-sectional.html">What Cross-Sectional Data Can and Cannot Tell Us</a>
-    </div>
-  </nav>
+  main {
+    margin: 20px auto;
+    padding: 24px 16px;
+  }
 
-  <main>
-    <h1>What Cross-Sectional Data Can and Cannot Tell Us</h1>
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+```
 
-    <h2>The claim</h2>
-    <p>Study G shows that young adults ages 18–25 reported more frequent anxiety symptoms in 2023 (14.7%) than in 2014 (8.1%). This means that anxiety became more common in this age group over these years.</p>
+&#x20; \</style>
+\</head>
+\<body>
 
-    <h2>What they actually did</h2>
-    <p>Every year, researchers picked a new group of about 27,000 adults to answer questions. People talked about their anxiety symptoms in the last 30 days. The researchers did not follow the same individuals from one year to the next.</p>
+&#x20; \<nav>
+&#x20;   \<div class="container">
+&#x20;     \<a href="index.html">Home\</a>
+&#x20;     \<a href="cross-sectional.html">Cross-Sectional Study\</a>
+&#x20;     \<a href="regression.html">Regression Analysis\</a>
+&#x20;     \<a href="ttest.html">T-Test Experiment\</a>
+&#x20;     \<a href="survey.html">Student Survey\</a>
+&#x20;   \</div>
+&#x20; \</nav>
 
-    <h2>Where the gap is</h2>
-    <p>The study shows that the total group percentage changed, but it does not show if specific individuals became more anxious as they got older. It also cannot prove what caused the change. On top of that, the researchers changed how they asked the questions in 2019. They switched from face-to-face visits to phone calls and online forms. This change might have made people give different answers.</p>
+&#x20; \<main>
+&#x20;   \<h1>What Cross-Sectional Data Can and Cannot Tell Us\</h1>
 
-    <h2>What cross-sectional data can tell us</h2>
-    <p>Cross-sectional data is good for showing how many people have a health problem at one moment. When you repeat these surveys, you can see if the overall percentage in a group goes up or down. But it cannot show how a single person changes over time, and it cannot prove a cause.</p>
+```
+<h2>The claim</h2>
+<p>
+  Study G shows that the percentage of young adults ages 18–25 reporting
+  frequent anxiety symptoms increased from 8.1% in 2014 to 14.7% in 2023.
+  This shows an increase in reported anxiety in this age group over these years.
+</p>
 
-    <h2>What would have been fair</h2>
-    <p>A fair conclusion is: "The percentage of adults ages 18–25 who said they had frequent anxiety went up between 2014 and 2023. However, this study cannot show if individual people changed or what caused the rise."</p>
+<h2>What they actually did</h2>
+<p>
+  This was a repeated cross-sectional study. Every year, researchers
+  collected information from a new group of about 27,000 adults.
+  Participants answered questions about their anxiety symptoms during
+  the last 30 days. The researchers did not follow the same individuals
+  from one year to the next.
+</p>
 
-    <footer>
-      <p>Nabin Khadka<br>PH 320 · Applied Biostatistics in Public Health</p>
-      <p><a href="index.html">Home</a></p>
-    </footer>
-  </main>
-</body>
-</html>
+<h2>Where the gap is</h2>
+<p>
+  The study shows that the overall percentage changed, but it does not
+  show whether specific individuals became more anxious as they got older.
+  It also cannot prove what caused the increase.
+</p>
+
+<p>
+  Another limitation is that the researchers changed how they collected
+  information in 2019. They switched from face-to-face interviews to
+  phone calls and online forms. This change might have affected how
+  people answered the questions.
+</p>
+
+<h2>What cross-sectional data can tell us</h2>
+<p>
+  Cross-sectional data is useful for showing how many people have a health
+  problem at a certain time. When researchers repeat these surveys, they
+  can see whether the overall percentage in a population goes up or down.
+  However, this type of study cannot show how one person changes over time
+  or prove that one factor caused another.
+</p>
+
+<h2>What would have been fair</h2>
+<p>
+  A fair conclusion is: "The percentage of adults ages 18–25 who reported
+  frequent anxiety increased between 2014 and 2023. However, this study
+  cannot show whether individual people changed or what caused the increase."
+</p>
+
+<footer>
+  <p>Nabin Khadka<br>PH 320 · Applied Biostatistics in Public Health</p>
+  <p><a href="index.html">Home</a></p>
+</footer>
+```
+
+&#x20; \</main>
+
+\</body>
+\</html>
