@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Does Your Writing Hand Beat Your Other Hand?</title>
+
   <style>
     :root {
       --navy: #123c69;
@@ -159,23 +160,38 @@
     }
   </style>
 </head>
+
 <body>
+
   <nav aria-label="Main navigation">
     <div class="container">
       <a href="index.html">Home</a>
-      <a href="cross-sectional.html">What Cross-Sectional Data Can and Cannot Tell Us</a>
-      <a href="regression.html">Smoking is injurious to health</a>
-      <a href="ttest.html" aria-current="page">Does Your Writing Hand Beat Your Other Hand?</a>
+      <a href="cross-sectional.html">Cross-Sectional Study</a>
+      <a href="regression.html">Regression Analysis</a>
+      <a href="ttest.html" aria-current="page">T-Test Experiment</a>
+      <a href="survey.html">Student Survey</a>
     </div>
   </nav>
 
   <main>
+
     <h1>Does Your Writing Hand Beat Your Other Hand?</h1>
 
-    <h2>What we did</h2>
-    <p>For this study, each student wrote the sentence “I am amazing” for one minute with their writing hand and then for one minute with their other hand. Everyone also answered the same yes/no question about whether they write in script. I compared the class writing-hand average to Dr. Jacques’s benchmark, compared the yes and no groups on writing-hand counts, and compared each student’s writing-hand count to their other-hand count. The whole class did this in the same room on the same day.</p>
+    <h2>What We Did</h2>
+
+    <p>
+      For this study, each student wrote the sentence "I am amazing"
+      for one minute with their writing hand and then for one minute
+      with their other hand. Everyone also answered the same yes/no
+      question about whether they write in script. I compared the
+      class writing-hand average to Dr. Jacques's benchmark, compared
+      the yes and no groups on writing-hand counts, and compared each
+      student's writing-hand count to their other-hand count. The
+      whole class did this in the same room on the same day.
+    </p>
 
     <h2>Results</h2>
+
     <div class="results-wrap">
       <table>
         <thead>
@@ -187,6 +203,7 @@
             <th scope="col">p-value</th>
           </tr>
         </thead>
+
         <tbody>
           <tr>
             <td>One-sample (class writing hand vs. benchmark)</td>
@@ -195,6 +212,7 @@
             <td>−1.67</td>
             <td>0.0011</td>
           </tr>
+
           <tr>
             <td>Independent-samples (Yes vs. No)</td>
             <td>6.40</td>
@@ -202,6 +220,7 @@
             <td>0.15</td>
             <td>0.85</td>
           </tr>
+
           <tr>
             <td>Paired-samples (writing hand vs. other hand)</td>
             <td>6.33</td>
@@ -213,68 +232,158 @@
       </table>
     </div>
 
-    <h2>The class writing hand compared with the benchmark</h2>
+    <h2>The Class Writing Hand Compared with the Benchmark</h2>
+
     <p><strong>Direction:</strong> The benchmark was higher.</p>
-    <p><strong>Size:</strong> The class mean was 1.67 lower than Dr. Jacques’s benchmark.</p>
-    <p><strong>Belief:</strong> The p-value was 0.0011, which is below .05.</p>
-    <p>The class wrote fewer times with their writing hand than the benchmark, and that difference was unlikely to be due to chance.</p>
 
-    <h2>The yes group compared with the no group</h2>
+    <p>
+      <strong>Size:</strong> The class mean was 1.67 lower than
+      Dr. Jacques's benchmark.
+    </p>
+
+    <p>
+      <strong>Belief:</strong> The p-value was 0.0011,
+      which is below .05.
+    </p>
+
+    <p>
+      The class wrote fewer times with their writing hand than
+      the benchmark, and that difference was unlikely to be due
+      to chance.
+    </p>
+
+    <h2>The Yes Group Compared with the No Group</h2>
+
     <p><strong>Direction:</strong> The yes group was slightly higher.</p>
-    <p><strong>Size:</strong> The yes group mean was 0.15 higher than the no group mean.</p>
-    <p><strong>Belief:</strong> The p-value was 0.85, which is above .05.</p>
-    <p>The yes and no groups were very similar, and the difference was not strong enough to say it was unlikely to be due to chance.</p>
 
-    <h2>Writing hand compared with other hand</h2>
+    <p>
+      <strong>Size:</strong> The yes group mean was 0.15 higher
+      than the no group mean.
+    </p>
+
+    <p>
+      <strong>Belief:</strong> The p-value was 0.85,
+      which is above .05.
+    </p>
+
+    <p>
+      The yes and no groups were very similar, and the difference
+      was not statistically significant. We do not have enough
+      evidence to conclude that the two groups were different.
+    </p>
+
+    <h2>Writing Hand Compared with Other Hand</h2>
+
     <p><strong>Direction:</strong> The writing hand was higher.</p>
-    <p><strong>Size:</strong> The writing-hand mean was 3.78 higher than the other-hand mean.</p>
-    <p><strong>Belief:</strong> The p-value was 0.000006, which is below .05.</p>
-    <p>Within the same students, the writing hand produced more counts than the other hand, and the difference was unlikely to be due to chance.</p>
 
-    <h2>In plain words</h2>
-    <p>The class was below the benchmark, but students wrote more with their writing hand than with their other hand. The yes and no groups had very similar writing-hand counts, and the results do not show that the yes/no answer caused any difference.</p>
+    <p>
+      <strong>Size:</strong> The writing-hand mean was 3.78 higher
+      than the other-hand mean.
+    </p>
 
-    <h2>What I would do differently</h2>
-    <p>This study was useful, but it had some real limits. The class was small, so splitting it into yes and no groups left very few students in each group, which made it harder to detect a meaningful difference. Everyone wrote with their writing hand first, so practice and tiredness likely affected the second round and got mixed into the results. The data came from one room on one day, so it does not tell us much about people outside this class. Also, even when a difference appears, it does not prove that the yes/no answer caused it.</p>
+    <p>
+      <strong>Belief:</strong> The p-value was 0.000006,
+      which is below .05.
+    </p>
 
-    <h2>Which test would you use?</h2>
+    <p>
+      Within the same students, the writing hand produced more
+      counts than the other hand, and the difference was
+      statistically significant.
+    </p>
+
+    <h2>In Plain Words</h2>
+
+    <p>
+      The class was below the benchmark, but students wrote more
+      with their writing hand than with their other hand. The yes
+      and no groups had very similar writing-hand counts, and the
+      results do not show a statistically significant difference
+      between those groups.
+    </p>
+
+    <h2>What I Would Do Differently</h2>
+
+    <p>
+      This study was useful, but it had some real limits. The class
+      was small, so splitting it into yes and no groups left very
+      few students in each group, which made it harder to detect
+      a meaningful difference. Everyone wrote with their writing
+      hand first, so practice and tiredness likely affected the
+      second round and got mixed into the results. The data came
+      from one room on one day, so it does not tell us much about
+      people outside this class.
+    </p>
+
+    <p>
+      If I repeated this experiment, I would include more students
+      from different groups and change the order of the writing
+      activity. Some students could start with their other hand
+      first. This would help reduce the effect of practice and
+      tiredness on the results.
+    </p>
+
+    <h2>Which Test Would You Use?</h2>
+
     <ol class="question-list">
+
       <li>
         <strong>Blood pressure before and after a program:</strong>
-        Paired-samples t-test. The same patients are measured twice, before and after the program.
+        Paired-samples t-test. The same patients are measured twice,
+        before and after the program.
       </li>
+
       <li>
         <strong>Sleep for commuters and on-campus students:</strong>
-        Independent-samples t-test. The question compares average sleep for two separate groups of students.
+        Independent-samples t-test. The question compares average
+        sleep for two separate groups of students.
       </li>
+
       <li>
         <strong>County average birth weight compared with 7.5 pounds:</strong>
-        One-sample t-test. One county average is being compared with a single benchmark value.
+        One-sample t-test. One county average is being compared
+        with a single benchmark value.
       </li>
+
       <li>
         <strong>Smoking and mental distress across 168 ZIP codes:</strong>
-        Regression. The question looks at the relationship between two numeric measures across ZIP codes.
+        Regression. The question looks at the relationship between
+        two numeric measures across ZIP codes.
       </li>
+
       <li>
         <strong>Heart rate in January and June:</strong>
-        Paired-samples t-test. The same gym members are measured at both times.
+        Paired-samples t-test. The same gym members are measured
+        at both times.
       </li>
+
       <li>
         <strong>Wait times at two hospitals:</strong>
-        Independent-samples t-test. The average wait times are compared between two separate hospitals.
+        Independent-samples t-test. The average wait times are
+        compared between two separate hospitals.
       </li>
+
       <li>
         <strong>Health insurance and smoking, both yes/no:</strong>
-        This is the one that is different: it is not a comparison of means. Both variables are categorical, and the question asks whether they are related; that calls for a categorical association test, which we have not covered yet.
+        This is the one that is different: it is not a comparison
+        of means. Both variables are categorical, and the question
+        asks whether they are related; that calls for a categorical
+        association test, which we have not covered yet.
       </li>
+
     </ol>
 
-    <p class="home-link"><a href="index.html">Home</a></p>
+    <p class="home-link">
+      <a href="index.html">Home</a>
+    </p>
+
   </main>
 
   <footer>
     Nabin Khadka<br>
     PH 320 · Applied Biostatistics in Public Health
   </footer>
+
 </body>
 </html>
+```
